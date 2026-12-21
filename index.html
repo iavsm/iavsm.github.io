@@ -307,7 +307,7 @@ footer{padding:28px max(5vw,16px) 96px;color:var(--soft);font-size:14px;border-t
 </main>
 
 <footer>
- <div class="wrap">© 2026 Vasim Imtiyaz Shaikh · Built by hand in HTML, CSS and JavaScript.</div>
+ <div class="wrap">© <span id="yr">2026</span> Vasim Imtiyaz Shaikh · Built by hand in HTML, CSS and JavaScript.</div>
 </footer>
 
 <div class="step" role="group" aria-label="Move between sections">
@@ -389,5 +389,6 @@ tb.addEventListener('click',()=>{const dark=root.dataset.theme?root.dataset.them
  root.dataset.theme=dark?'light':'dark';try{localStorage.setItem('vs-theme',root.dataset.theme)}catch(e){}});
 }
 </script>
+<script>document.getElementById("yr").textContent=new Date().getFullYear();</script>
 </body>
 </html>
